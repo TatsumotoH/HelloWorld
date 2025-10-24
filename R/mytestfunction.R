@@ -1,5 +1,5 @@
 #自分のRオブジェクトなどを定義する
-printHello = function(){ print("Hello R world")}
+printHello = function(){ print("Hello git world")}
 
 myvar1 = c(1:100)
 myvar2 = c("Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday")
